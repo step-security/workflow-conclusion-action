@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "technote-space/workflow-conclusion-action",
+    "synced_tag": "v3.0.3",
+    "synced_commit": "45ce8e0eb155657ab8ccf346ade734257fd196a5",
+    "archived": true
+  },
+  "build": {
+    "package_manager": "yarn@1.22.22",
+    "node_version": "24",
+    "script": "build"
+  }
+}
